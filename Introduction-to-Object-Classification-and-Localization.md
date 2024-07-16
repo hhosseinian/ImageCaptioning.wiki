@@ -61,5 +61,3 @@
   - Uses L1 for large errors, balancing the benefits of both.
 
 Understanding these concepts and methodologies highlights the complexity and capabilities of modern neural networks in addressing both classification and localization challenges, driving advancements across various technological fields.
-
-**Disclaimer**: This note was generated using ChatGPT to aid in my interview preparation. The original content is a summary of my notes developed based on the Udacity Nanodegree program in Computer Vision.
