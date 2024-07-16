@@ -1,1 +1,1 @@
-Disclaimer: This note is generated using ChatGPT to aid in my interview preparation. The original content is a summary of my notes developed based on the Udacity Nanodegree program in Computer Vision.
+Disclaimer: This page is based on a summary of my notes from the Udacity Nanodegree program in Computer Vision.
