@@ -55,7 +55,7 @@
 
 - **L1 Loss**: Measures distance between predicted and true values; less sensitive to small errors.
 - **Mean Squared Error (MSE) Loss**: Sensitive to large errors; penalizes outliers.
-- **Smooth L1 Loss**:
+- **[Smooth L1 Loss](https://pytorch.org/docs/stable/generated/torch.nn.SmoothL1Loss.html#torch.nn.SmoothL1Loss)**:
   - Combines L1 and MSE.
   - Uses MSE for small errors.
   - Uses L1 for large errors, balancing the benefits of both.
